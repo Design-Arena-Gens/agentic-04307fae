@@ -914,4 +914,8 @@ config/database.yml
 *.tar
 *.zip
 
+# WhatsApp session
+.wwebjs_auth/
+.wwebjs_cache/
+
 # ===== END =====
